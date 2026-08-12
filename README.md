@@ -12,6 +12,6 @@ Then open `http://127.0.0.1:8000/`.
 
 ## Public page
 
-https://openagent.studio/colbert-late-interaction-maxsim-lab-20260812-143458/
+https://agentslayer.com/colbert-late-interaction-maxsim-lab-20260812-143458/
 
 The page is a standalone HTML, CSS, and JavaScript artifact. It uses transparent hand-authored teaching vectors and does not call a model or content-generation API.
